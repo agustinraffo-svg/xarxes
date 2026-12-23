@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex">
+<title>Jeeves × Xarxes (Tiagora) · Propuesta comercial</title><style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--gold:#C9A84C;--gold-light:#E8C96A;--gold-pale:#FDF3D7;--dark:#0A0A0A;--dark2:#141414;--dark3:#1E1E1E;--gray:#6B7280;--gray-light:#9CA3AF;--white:#fff;--off-white:#F9F9F7;--border:rgba(255,255,255,.08);--radius:16px;--radius-sm:10px}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',Helvetica,Arial,sans-serif;background:var(--off-white);color:#111;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1{font-size:clamp(2.2rem,5vw,3.8rem);font-weight:800;line-height:1.1;letter-spacing:-.03em}
+h2{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:800;line-height:1.15;letter-spacing:-.025em}
+h3{font-size:1.25rem;font-weight:700}h4{font-size:1rem;font-weight:600}
+p{color:#444}em{font-style:normal;color:var(--gold)}
+nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid #E5E7EB;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav-brand{display:flex;align-items:center;gap:1rem}
+.jeeves-logo{font-size:1.3rem;font-weight:900;letter-spacing:-.04em;color:#0A0A0A}
+.nav-divider{width:1px;height:24px;background:#D1D5DB}
+.nav-client{font-size:.85rem;font-weight:700;color:#2563EB;letter-spacing:.02em}
+.nav-links{display:flex;gap:.5rem}
+.nav-links a{font-size:.8rem;font-weight:500;color:#555;text-decoration:none;padding:.4rem .75rem;border-radius:6px;transition:all .2s}
+.nav-links a:hover{background:#F3F4F6;color:#111}
+.nav-cta{background:var(--dark);color:#fff;font-size:.82rem;font-weight:600;padding:.5rem 1.1rem;border-radius:8px;text-decoration:none}
+.section{padding:6rem 2rem}
+.section.dark{background:var(--dark);color:#fff}.section.dark p{color:var(--gray-light)}
+.section.dark-alt{background:var(--dark2);color:#fff}.section.dark-alt p{color:var(--gray-light)}
+.container{max-width:1100px;margin:0 auto}
+.section-badge{display:inline-flex;align-items:center;gap:.5rem;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(201,168,76,.12);color:var(--gold);border:1px solid rgba(201,168,76,.3);padding:.35rem .85rem;border-radius:999px;margin-bottom:1.25rem}
+#sec-hero{background:var(--dark);padding:6rem 2rem 5rem;color:#fff;position:relative;overflow:hidden}
+#sec-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 80% 50%,rgba(201,168,76,.12) 0%,transparent 70%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.hero-label{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.hero-title{color:#fff;margin-bottom:1.25rem}
+.hero-subtitle{font-size:1.1rem;color:#9CA3AF;margin-bottom:2.5rem;line-height:1.7}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 2rem;margin-top:2.5rem}
+.hero-stat .num{font-size:2rem;font-weight:900;color:var(--gold);letter-spacing:-.03em}
+.hero-stat .lbl{font-size:.75rem;color:#6B7280;font-weight:500;margin-top:.15rem}
+.hero-cta-group{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.btn-primary{background:var(--gold);color:var(--dark);font-weight:700;font-size:.9rem;padding:.85rem 1.8rem;border-radius:10px;text-decoration:none;display:inline-block;transition:all .2s}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-1px)}
+.btn-wa{background:#25D366;color:#fff}.btn-wa:hover{background:#1ebe5b}
+.btn-ghost{color:var(--gray-light);font-weight:500;font-size:.9rem;text-decoration:none}
+.btn-ghost:hover{color:#fff}
+.hero-visual{position:relative;display:flex;flex-direction:column;align-items:center;gap:1.5rem}
+.jcard{width:100%;max-width:470px;aspect-ratio:1.586;border-radius:24px;padding:1.9rem 2.1rem;background:linear-gradient(125deg,#0D0D0D 0%,#1B1B1B 48%,#2B2412 100%);border:1px solid rgba(201,168,76,.35);box-shadow:0 30px 60px rgba(0,0,0,.55);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-2.5deg)}
+.jcard::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 55% 70% at 82% 12%,rgba(201,168,76,.22) 0%,transparent 65%);pointer-events:none}
+.jcard::after{content:'';position:absolute;top:-60%;left:-20%;width:55%;height:220%;background:linear-gradient(100deg,transparent 0%,rgba(255,255,255,.045) 45%,rgba(255,255,255,.09) 50%,rgba(255,255,255,.045) 55%,transparent 100%);transform:rotate(12deg);pointer-events:none}
+.jcard-top,.jcard-bottom{display:flex;justify-content:space-between}
+.jcard-top{align-items:flex-start}.jcard-bottom{align-items:flex-end}
+.jcard-logo{font-size:1.45rem;font-weight:900;letter-spacing:-.04em;color:#fff}
+.jcard-elite{font-size:.68rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(201,168,76,.45);padding:.32rem .8rem;border-radius:999px}
+.jcard-mid{display:flex;align-items:center;gap:1rem}
+.jcard-chip{width:48px;height:36px;border-radius:7px;background:linear-gradient(135deg,#E8C96A 0%,#C9A84C 45%,#9A7B32 100%);position:relative}
+.jcard-chip::before{content:'';position:absolute;inset:6px;border:1px solid rgba(60,45,10,.55);border-radius:4px}
+.jcard-wave{font-size:1.2rem;color:rgba(255,255,255,.55);transform:rotate(90deg)}
+.jcard-number{font-size:clamp(1.05rem,2.2vw,1.35rem);font-weight:600;color:#E5E7EB;letter-spacing:.14em}
+.jcard .lbl{font-size:.55rem;letter-spacing:.18em;text-transform:uppercase;color:#6B7280;margin-bottom:.2rem}
+.jcard-holder .val{font-size:.95rem;font-weight:700;color:#fff;letter-spacing:.08em;text-transform:uppercase}
+.jcard-exp .val{font-size:.85rem;font-weight:600;color:#D1D5DB;letter-spacing:.08em}
+.jcard-company{font-size:.95rem;font-weight:800;letter-spacing:.06em;color:var(--gold)}
+.jcard-caption{font-size:.78rem;color:#6B7280;text-align:center}.jcard-caption strong{color:var(--gold)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.feat-card{background:var(--dark3);border:1px solid var(--border);border-radius:var(--radius);padding:1.75rem}
+.feat-card-light{background:#fff;border:1px solid #E5E7EB;border-radius:var(--radius);padding:1.75rem}
+.feat-icon{font-size:2rem;margin-bottom:1rem}
+.feat-card h4{font-weight:700;color:#fff;margin-bottom:.5rem}.feat-card p{font-size:.85rem;line-height:1.65}
+.feat-card-light h4{font-weight:700;color:#111;margin-bottom:.5rem}.feat-card-light p{font-size:.85rem;line-height:1.65;color:#555}
+.sec-header{margin-bottom:3rem}.sec-header p{font-size:1.05rem;margin-top:.75rem;max-width:660px}
+.section.dark .sec-header h2,.section.dark-alt .sec-header h2{color:#fff}
+.compare-wrap{overflow-x:auto}
+.compare-table{width:100%;border-collapse:collapse;margin-top:2rem;min-width:600px}
+.role-table{min-width:600px}
+.compare-table th{padding:1rem 1.25rem;text-align:left;font-size:.8rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#9CA3AF;border-bottom:1px solid var(--border)}
+.compare-table td{padding:1rem 1.25rem;font-size:.88rem;color:#D1D5DB;border-bottom:1px solid rgba(255,255,255,.04)}
+.compare-table th:not(:first-child),.compare-table td:not(:first-child){text-align:center}
+.compare-table .col-jeeves{background:rgba(201,168,76,.06)}.compare-table th.col-jeeves{color:var(--gold)}
+.pain-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.pain-card{background:#fff;border:1px solid #E5E7EB;border-left:4px solid var(--gold);border-radius:var(--radius-sm);padding:1.25rem 1.4rem}
+.pain-card h4{font-size:.95rem;color:#111;margin-bottom:.35rem}.pain-card p{font-size:.84rem;color:#555}
+.pain-card .fix{margin-top:.6rem;font-size:.8rem;font-weight:600;color:#8A6D2B}
+.entity-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:2rem}
+.entity{background:var(--dark3);border:1px solid var(--border);border-radius:var(--radius);padding:1.6rem}
+.entity .flag{font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.entity h4{color:#fff;font-size:1.1rem;margin:.4rem 0 .8rem}
+.entity ul{list-style:none}
+.entity li{font-size:.85rem;color:#D1D5DB;padding:.35rem 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.entity li:last-child{border-bottom:none}.entity li strong{color:var(--gold)}
+.role-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid #E5E7EB}
+.role-table th{background:#111;color:#D1D5DB;font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;padding:.85rem 1rem;text-align:left}
+.role-table td{padding:.85rem 1rem;font-size:.88rem;border-top:1px solid #F0F0F0}
+.example{margin-top:2rem;background:var(--dark);border-radius:18px;padding:1.75rem 2rem;color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:center}
+.example .tag{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:#6B7280;font-weight:700}
+.example .ok{color:#34D399;font-size:.75rem;font-weight:800;margin-left:.5rem}
+.example .what{font-size:1.4rem;font-weight:800;margin-top:.4rem}
+.example .meta{font-size:.8rem;color:#9CA3AF;margin-top:.3rem}
+.example ul{list-style:none}.example li{font-size:.85rem;color:#D1D5DB;padding:.25rem 0}
+.wa-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.phones{display:flex;gap:1.25rem;justify-content:center;align-items:flex-start}
+.phone{width:220px;border-radius:30px;background:#111;padding:10px;box-shadow:0 25px 50px rgba(0,0,0,.5);border:1px solid #333}
+.phone img{width:100%;display:block;border-radius:22px}.phone.b{margin-top:3rem}
+.wa-steps{list-style:none;counter-reset:s}
+.wa-steps li{counter-increment:s;position:relative;padding:0 0 1.3rem 3rem}
+.wa-steps li::before{content:counter(s);position:absolute;left:0;top:0;width:2rem;height:2rem;border-radius:50%;background:#25D366;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.wa-steps h4{color:#fff;font-size:.98rem}.wa-steps p{font-size:.84rem;margin-top:.2rem}
+.fee-box{background:#fff;border:1px solid #E5E7EB;border-radius:20px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.06)}
+.fee-top{background:var(--dark);padding:2rem;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.fee-top .k{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#6B7280;font-weight:700}
+.fee-top .price{font-size:2.6rem;font-weight:900;color:#fff;letter-spacing:-.04em}
+.fee-top .price s{color:#6B7280;font-size:1.4rem;margin-right:.5rem}
+.fee-top .price span{font-size:.95rem;color:var(--gold);font-weight:700;margin-left:.4rem}
+.fee-top .sub{color:#9CA3AF;font-size:.85rem}
+.fee-top .rhs{color:#fff;font-weight:800;font-size:1.2rem}
+.fee-body{padding:2rem}
+.fee-body .k{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gray)}
+.months{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin:1rem 0 .6rem}
+.months div{height:38px;border-radius:6px;font-size:.68rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.m-free{background:#34D399;color:#064E3B}
+.m-cond{background:#FDF3D7;color:#8A6D2B;border:1px dashed #C9A84C}
+.legend{display:flex;gap:1.5rem;flex-wrap:wrap;font-size:.78rem;color:#555}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:.4rem;vertical-align:middle}
+.cond-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.75rem}
+.cond{border:1px solid #E5E7EB;border-radius:12px;padding:1.2rem;background:#FAFAFA}
+.cond .big{font-size:1.5rem;font-weight:900;color:#111;letter-spacing:-.03em}
+.cond .lbl{font-size:.78rem;color:#6B7280}
+.note{font-size:.82rem;color:#555;margin-top:1.5rem}
+.calc-wrapper{background:#fff;border-radius:20px;border:1px solid #E5E7EB;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.06);margin-top:2.5rem}
+.calc-header{background:var(--dark);padding:1.5rem 2rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.calc-header h3{color:#fff;font-size:1rem}
+.badge{font-size:.65rem;font-weight:700;letter-spacing:.06em;background:rgba(201,168,76,.2);color:var(--gold);border:1px solid rgba(201,168,76,.4);padding:.25rem .65rem;border-radius:999px}
+.calc-body{padding:2rem}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.calc-section-title{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gray);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:1px solid #E5E7EB}
+.calc-field{margin-bottom:1.25rem}
+.calc-field label{font-size:.82rem;font-weight:600;color:#374151;display:block;margin-bottom:.4rem}
+.calc-input-wrap{position:relative}
+.calc-input-wrap .prefix{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;font-weight:600;color:var(--gray)}
+.calc-input-wrap .suffix{position:absolute;right:.75rem;top:50%;transform:translateY(-50%);font-size:.75rem;color:var(--gray)}
+input[type=number]{width:100%;padding:.65rem 3.8rem .65rem 2rem;border:1.5px solid #E8C96A;border-radius:8px;font-size:.9rem;font-family:inherit;background:#FFFBEF;color:#111;-moz-appearance:textfield}
+input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none}
+input[type=number]:focus{outline:none;border-color:var(--gold);background:#fff}
+.calc-results{background:var(--dark);border-radius:14px;padding:1.75rem}
+.calc-results h4{color:#fff;margin-bottom:1rem;font-size:.95rem}
+.result-row{display:flex;justify-content:space-between;align-items:center;padding:.65rem 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.result-row:last-child{border-bottom:none}
+.result-label{font-size:.82rem;color:#9CA3AF}.result-value{font-size:.9rem;font-weight:700;color:#fff}
+.result-row.highlight{background:rgba(201,168,76,.08);margin:0 -1rem;padding:.65rem 1rem;border-radius:8px}
+.result-row.highlight .result-label,.result-row.highlight .result-value{color:var(--gold)}
+.result-row.total .result-label{color:#fff;font-weight:700}
+.result-row.total .result-value{font-size:1.3rem;color:var(--gold)}
+.status{font-weight:800}.status.ok{color:#34D399}.status.ko{color:#F87171}
+.calc-foot{font-size:.75rem;color:var(--gray);margin-top:1rem}
+.partner{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.partner-steps{list-style:none}
+.partner-steps li{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:1rem 1.2rem;margin-bottom:.8rem}
+.partner-steps .when{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8A6D2B}
+.partner-steps h4{font-size:.95rem;color:#111;margin-top:.2rem}.partner-steps p{font-size:.84rem;color:#555}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.flow::before{content:'';position:absolute;top:28px;left:12.5%;right:12.5%;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold-light))}
+.flow-step{text-align:center;padding:0 1rem}
+.flow-dot{width:56px;height:56px;border-radius:50%;background:var(--dark3);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.4rem;position:relative;z-index:1}
+.flow-step h4{font-size:.88rem;color:#fff;margin-bottom:.4rem}.flow-step p{font-size:.78rem;color:#6B7280}
+.flow-time{font-size:.7rem;color:var(--gold);font-weight:700;margin-top:.4rem}
+.onb-box{margin-top:3rem;background:var(--dark3);border:1px solid rgba(201,168,76,.25);border-radius:var(--radius);padding:1.75rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.onb-box h4{color:#fff;font-size:1.05rem}.onb-box p{font-size:.85rem;margin-top:.3rem;max-width:560px}
+#sec-cta{background:var(--dark);padding:6rem 2rem}
+.cta-card{background:linear-gradient(135deg,#1A1A1A 0%,#222 100%);border:1px solid rgba(201,168,76,.2);border-radius:24px;padding:4rem;text-align:center;position:relative;overflow:hidden}
+.cta-card::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(201,168,76,.1) 0%,transparent 70%)}
+.cta-card>*{position:relative;z-index:1}
+.cta-card h2{color:#fff}.cta-card>p{color:#9CA3AF;font-size:1.05rem;margin-top:.75rem}
+.contact-card{display:inline-flex;align-items:center;gap:1.5rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:1.5rem 2.5rem;margin-top:2.5rem}
+.contact-avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--gold) 0%,#E8A84C 100%);display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:900;color:var(--dark)}
+.contact-info{text-align:left}
+.contact-info .name{font-weight:700;color:#fff}.contact-info .role{font-size:.8rem;color:#9CA3AF}
+.contact-info .email,.contact-info a{font-size:.82rem;color:var(--gold);text-decoration:none;display:block;margin-top:.2rem}
+.cta-buttons{display:flex;gap:1rem;justify-content:center;margin-top:1.75rem;flex-wrap:wrap}
+.cta-small{font-size:.8rem;color:#6B7280;margin-top:1rem}
+footer{background:var(--dark);border-top:1px solid rgba(255,255,255,.06);padding:2rem;text-align:center}
+footer p{font-size:.78rem;color:#6B7280}footer strong{color:#9CA3AF}
+@media (max-width:768px){
+.hero-grid,.grid-2,.calc-grid,.pain-grid,.entity-grid,.wa-wrap,.partner,.example{grid-template-columns:1fr}
+.cond-grid,.flow{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:1fr}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}.hero-stat .num{font-size:1.6rem}.nav-cta{font-size:.72rem;padding:.45rem .7rem}.nav-divider{display:none}
+.flow::before{display:none}.flow-step{margin-bottom:1.5rem}
+nav{padding:0 1rem}.nav-links{display:none}
+.months{grid-template-columns:repeat(6,1fr)}
+.phone{width:150px}.cta-card{padding:2.5rem 1.25rem}.contact-card{padding:1.25rem}
+.section{padding:4rem 1.25rem}#sec-hero{padding:4rem 1.25rem}
+}
+.result-value{white-space:nowrap;margin-left:.75rem}.fee-top .price span{white-space:nowrap;display:inline-block}.compare-table td.col-jeeves{max-width:340px}.jcard-company{font-size:.74rem}.jcard-holder .val{font-size:.8rem;letter-spacing:.05em}.jcard-exp .val{font-size:.78rem}.jcard-bottom{gap:.75rem}
+.route{width:100%;max-width:440px;background:linear-gradient(125deg,#0D0D0D 0%,#1B1B1B 48%,#2B2412 100%);border:1px solid rgba(201,168,76,.35);border-radius:24px;padding:1.8rem;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.route .stop{background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:14px;padding:1rem 1.2rem}
+.route .k{font-size:.68rem;font-weight:700;color:var(--gold)}
+.route .v{font-size:1.1rem;font-weight:800;color:#fff}
+.route .d{font-size:.8rem;color:#9CA3AF}
+.route .leg{padding:.55rem 0 .55rem 1.4rem;margin-left:1.2rem;border-left:2px solid var(--gold);font-size:.8rem;color:#D1D5DB}
+.compare-table td.col-jeeves{max-width:none}
+.compare-table tbody td:first-child{font-weight:600}
+@media (max-width:768px){.contact-card{gap:.9rem;padding:1.1rem}.contact-avatar{flex:none;width:44px;height:44px;font-size:1rem}.cond-grid{grid-template-columns:1fr}.fee-top .price s{display:block}}
+</style></head><body>
+<nav>
+  <div class="nav-brand"><span class="jeeves-logo">Jeeves</span><span class="nav-divider"></span><span class="nav-client">XARXES · TIAGORA</span></div>
+  <div class="nav-links"><a href="#sec-contexto">Contexto</a><a href="#sec-pagos">Fondeo y pagos</a><a href="#sec-condiciones">Condiciones</a><a href="#sec-onboarding">Demo y onboarding</a></div>
+  <a class="nav-cta" href="#sec-cta">Próximos pasos →</a>
+</nav>
+<header id="sec-hero"><div class="container hero-grid">
+  <div>
+    <div class="hero-label">Jeeves × Xarxes (Tiagora) · Propuesta comercial · Diciembre 2026</div>
+    <h1 class="hero-title">De pesos en el Galicia <em>a dólares para pagar a sus proveedores.</em></h1>
+    <p class="hero-subtitle">Marcial, Julio: esta propuesta toma como base los USD 450.000 que Xarxes pagó por Payoneer en 2026, con origen en pesos y destino en dólares.</p>
+    <div class="hero-cta-group"><a class="btn-primary" href="https://flows.jeev.es/fb183c49-1421-4aaf-ae0b-c9a09faf59ea" target="_blank" rel="noopener">Abrir la cuenta →</a><a class="btn-ghost" href="#sec-condiciones">Ver condiciones ↓</a></div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">US$0</div><div class="lbl">Comisión por transferencia, de entrada y de salida</div></div>
+      <div class="hero-stat"><div class="num">~30 min</div><div class="lbl">De la transferencia en pesos al saldo en dólares</div></div>
+      <div class="hero-stat"><div class="num">3 meses</div><div class="lbl">Sin suscripción, desde la activación</div></div>
+      <div class="hero-stat"><div class="num">USD 300</div><div class="lbl">Suscripción mensual desde el mes 4</div></div>
+    </div>
+  </div>
+  <div class="hero-visual"><div class="route">
+    <div class="stop"><div class="k">Origen</div><div class="v">Pesos en Banco Galicia</div><div class="d">Transferencia local a un CVU a nombre de Xarxes</div></div>
+    <div class="leg">Conversión automática, en unos 30 minutos</div>
+    <div class="stop"><div class="k">Cuenta Jeeves</div><div class="v">Saldo en USDC, 1 a 1 con el dólar</div><div class="d">Disponible para pagar</div></div>
+    <div class="leg">Fedwire, ACH, SWIFT o moneda local</div>
+    <div class="stop"><div class="k">Destino</div><div class="v">Banco del proveedor</div><div class="d">Con comprobante a nombre de Xarxes</div></div>
+  </div></div>
+</div></header>
+
+<section class="section" id="sec-contexto"><div class="container">
+  <div class="sec-header"><div class="section-badge">① Lo que nos contaron</div>
+    <h2>Pocos pagos, <em>de montos importantes.</em></h2>
+    <p>De la llamada del 23 de diciembre: pagan a dos proveedores grandes en el exterior, siempre partiendo de pesos, y para 2027 esperan un volumen similar.</p></div>
+  <div class="pain-grid">
+    <div class="pain-card"><h4>Payoneer les cobra 2% de salida</h4><p>Sobre USD 450.000, son unos USD 9.000 al año.</p><div class="fix">→ En Jeeves la transferencia de salida no tiene comisión</div></div>
+    <div class="pain-card"><h4>Llegar al dólar suma pasos</h4><p>Hoy pasan por contado con liquidez a través de PPI, con su comisión y al menos un día de espera.</p><div class="fix">→ Transfieren pesos desde el Galicia y ven el saldo en unos 30 minutos</div></div>
+    <div class="pain-card"><h4>La cuenta tenía que estar a nombre de la empresa</h4><p>Con Payoneer hubo que presentar documentación para que les autorizaran el giro.</p><div class="fix">→ El CVU en pesos y la cuenta en EE. UU. figuran a nombre de Xarxes</div></div>
+    <div class="pain-card"><h4>Un proveedor no encontraba el pago</h4><p>Necesitan que quien cobra pueda identificar quién le transfirió.</p><div class="fix">→ Comprobante tipo MT103 en cada pago, con Xarxes como originador</div></div>
+  </div>
+</div></section>
+
+<section class="section dark" id="sec-pagos"><div class="container">
+  <div class="sec-header"><div class="section-badge">② Fondeo y pagos</div>
+    <h2>Un pago de USD 100.000, <em>de punta a punta.</em></h2>
+    <p>El ejemplo que planteó Marcial en la llamada: los pesos están en el Galicia y hay que pagarle a un proveedor del exterior.</p></div>
+  <div class="flow">
+    <div class="flow-step"><div class="flow-dot">1</div><h4>Miran la cotización</h4><p>Sigue al dólar cripto y ya incluye el spread de Jeeves</p></div>
+    <div class="flow-step"><div class="flow-dot">2</div><h4>Transfieren los pesos</h4><p>Del Galicia al CVU de Xarxes en nuestro partner local</p></div>
+    <div class="flow-step"><div class="flow-dot">3</div><h4>Se acreditan los dólares</h4><p>El saldo aparece en USDC en unos 30 minutos</p></div>
+    <div class="flow-step"><div class="flow-dot">4</div><h4>Pagan al proveedor</h4><p>En el momento o con fecha programada, y descargan el comprobante</p></div>
+  </div>
+  <h3 style="color:#fff;margin-top:3.5rem">Cómo puede cobrar el proveedor</h3>
+  <div class="compare-wrap"><table class="compare-table">
+    <thead><tr><th>Vía</th><th>Destino</th><th>Tiempo estimado</th><th class="col-jeeves">Comisión Jeeves</th></tr></thead>
+    <tbody>
+      <tr><td>Fedwire</td><td>Bancos de EE. UU., en dólares</td><td>En el momento</td><td class="col-jeeves">US$0</td></tr>
+      <tr><td>ACH</td><td>Bancos de EE. UU., en dólares</td><td>En el día, hasta 2 días hábiles</td><td class="col-jeeves">US$0</td></tr>
+      <tr><td>SWIFT</td><td>Otros países, en dólares</td><td>1 a 3 días</td><td class="col-jeeves">US$0</td></tr>
+      <tr><td>Pago local</td><td>China en yuanes, entre otros</td><td>Unos 30 minutos</td><td class="col-jeeves">US$0, con conversión de moneda</td></tr>
+    </tbody></table></div>
+  <div class="grid-2" style="margin-top:2.5rem">
+    <div class="feat-card"><h4>Qué ve el proveedor</h4><p>El nombre que aparece en su extracto depende de la ruta bancaria, así que no podemos garantizarlo en todos los casos. El comprobante sí identifica siempre a Xarxes: se genera con cada transferencia y se lo pueden mandar enseguida.</p></div>
+    <div class="feat-card"><h4>Normativa y registración</h4><p>El fondeo en pesos se encuadra como compra de activos líquidos. Como hablamos, tiene las mismas restricciones que el contado con liquidez si operan en el MULC. Les mando la normativa aparte para que la revisen con su contador antes de operar.</p></div>
+  </div>
+  <p style="font-size:.88rem;margin-top:1.5rem">Si prefieren seguir con contado con liquidez, también pueden fondear en dólares: la cuenta en EE. UU. a nombre de Xarxes recibe transferencias bancarias.</p>
+</div></section>
+
+<section class="section" id="sec-condiciones" style="background:#F2EFE6"><div class="container">
+  <div class="sec-header"><div class="section-badge">③ Condiciones comerciales</div>
+    <h2>Suscripción fija, <em>sin comisión por transferir.</em></h2>
+    <p>Los primeros 3 meses no se paga suscripción. Desde el mes 4 son USD 300 por mes, sin importar cuánto transfieran.</p></div>
+  <div class="fee-box">
+    <div class="fee-top">
+      <div><div class="k">Suscripción</div><div class="price"><s style="white-space:nowrap">USD 300/mes</s>US$0<span style="letter-spacing:0">meses 1 a 3</span></div><div class="sub">Desde el mes 4: USD 300 por mes</div></div>
+      <div><div class="k">Transferencias</div><div class="rhs">US$0 de entrada y de salida</div><div class="sub">SWIFT incluido</div></div>
+    </div>
+    <div class="fee-body">
+      <div class="k">Primer año, mes a mes</div>
+      <div class="months"><div class="m-free">Mes 1</div><div class="m-free">Mes 2</div><div class="m-free">Mes 3</div><div class="m-cond">Mes 4</div><div class="m-cond">Mes 5</div><div class="m-cond">Mes 6</div><div class="m-cond">Mes 7</div><div class="m-cond">Mes 8</div><div class="m-cond">Mes 9</div><div class="m-cond">Mes 10</div><div class="m-cond">Mes 11</div><div class="m-cond">Mes 12</div></div>
+      <div class="legend"><span><i style="background:#34D399"></i>Sin suscripción</span><span><i style="background:#FDF3D7;border:1px dashed #C9A84C"></i>USD 300 por mes</span></div>
+      <div class="cond-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+        <div class="cond"><div class="big">USD 2.700</div><div class="lbl">Suscripción total del primer año. Desde el segundo, USD 3.600</div></div>
+        <div class="cond"><div class="big">Dólar cripto</div><div class="lbl">Referencia para convertir pesos, con el spread incluido en la cotización que ven</div></div>
+        <div class="cond"><div class="big">Tarjetas: USD 0</div><div class="lbl">Emisión y uso sin costo, si más adelante las necesitan para viajes o software. En otra moneda aplica el tipo de cambio</div></div>
+      </div>
+      <p class="note">Si un mes gastan USD 10.000 o más con tarjetas Jeeves, ese mes no pagan suscripción. No hace falta usar tarjetas para operar.</p>
+    </div>
+  </div>
+  <div class="calc-wrapper">
+    <div class="calc-header"><h3>Comisiones en un año · Payoneer y Jeeves</h3><span class="badge">Los campos dorados se pueden editar</span></div>
+    <div class="calc-body"><div class="calc-grid">
+      <div>
+        <div class="calc-section-title">Su operación</div>
+        <div class="calc-field"><label for="i-vol">Pagos a proveedores en el año</label><div class="calc-input-wrap"><span class="prefix">$</span><input type="number" id="i-vol" value="450000" min="0"><span class="suffix">USD</span></div></div>
+        <div class="calc-field"><label for="i-pay">Comisión de salida de Payoneer</label><div class="calc-input-wrap"><input type="number" id="i-pay" value="2" min="0" step="0.1" style="padding-left:.75rem"><span class="suffix">%</span></div></div>
+        <div class="calc-field"><label for="i-ppi">Comisión de PPI</label><div class="calc-input-wrap"><input type="number" id="i-ppi" value="0" min="0" step="0.1" style="padding-left:.75rem"><span class="suffix">%</span></div></div>
+        <p class="calc-foot">La comisión de PPI está en 0 porque no tenemos el dato: carguen la que pagan hoy.</p>
+      </div>
+      <div class="calc-results">
+        <h4>Resultado</h4>
+        <div class="result-row"><span class="result-label">Payoneer: comisión de salida</span><span class="result-value" id="o-pay"></span></div>
+        <div class="result-row"><span class="result-label">PPI: comisión</span><span class="result-value" id="o-ppi"></span></div>
+        <div class="result-row"><span class="result-label">Jeeves: transferencias</span><span class="result-value">US$ 0</span></div>
+        <div class="result-row"><span class="result-label">Jeeves: suscripción, primer año</span><span class="result-value">US$ 2.700</span></div>
+        <div class="result-row total"><span class="result-label" id="l-1"></span><span class="result-value" id="o-1"></span></div>
+        <div class="result-row highlight"><span class="result-label" id="l-2"></span><span class="result-value" id="o-2"></span></div>
+      </div>
+    </div>
+    <p class="calc-foot">Compara solo comisiones y suscripción. No incluye la diferencia de tipo de cambio entre el dólar cripto y el contado con liquidez, que varía todos los días: conviene comparar las dos cotizaciones en el momento de cada operación.</p></div>
+  </div>
+</div></section>
+
+<section class="section dark" id="sec-onboarding"><div class="container">
+  <div class="sec-header"><div class="section-badge">④ Demo y onboarding</div>
+    <h2>Abran la cuenta ahora, <em>úsenla cuando llegue el próximo pago.</em></h2>
+    <p>Sabemos que los pagos de enero pueden pasar a febrero o marzo. Tener la cuenta lista antes les permite probar el circuito con un monto chico. No hace falta cerrar Payoneer.</p></div>
+  <div class="flow">
+    <div class="flow-step"><div class="flow-dot">1</div><h4>Formulario</h4><p>Cargan los datos de Xarxes y me avisan</p></div>
+    <div class="flow-step"><div class="flow-dot">2</div><h4>Aprobación</h4><p>Reviso la solicitud y sigo el alta; si falta un documento, se lo pido</p></div>
+    <div class="flow-step"><div class="flow-dot">3</div><h4>Prueba</h4><p>Hacemos juntos un fondeo en pesos y un pago de bajo monto</p></div>
+    <div class="flow-step"><div class="flow-dot">4</div><h4>Primer pago</h4><p>El próximo a proveedores</p><div class="flow-time">Febrero o marzo de 2027</div></div>
+  </div>
+  <div class="grid-2" style="margin-top:3rem">
+    <div class="onb-box" style="margin-top:0"><div><h4>Link de onboarding</h4><p>El formulario online de Xarxes. El checklist exacto de documentos se los comparto al confirmar los datos de la sociedad.</p></div><a class="btn-primary" href="https://flows.jeev.es/fb183c49-1421-4aaf-ae0b-c9a09faf59ea" target="_blank" rel="noopener">Abrir la cuenta →</a></div>
+    <div class="onb-box" style="margin-top:0"><div><h4>Demo pública</h4><p>Recorran la plataforma por su cuenta: fondeo, proveedores y transferencias.</p></div><a class="btn-primary" href="http://web-demo.jeev.es/" target="_blank" rel="noopener">Abrir la demo →</a></div>
+  </div>
+</div></section>
+
+<section id="sec-cta"><div class="container"><div class="cta-card">
+  <div class="section-badge">Próximo paso</div>
+  <h2>Marcial, Julio: completen el formulario y avísenme.</h2>
+  <p>Con eso empezamos el alta, así la cuenta está probada antes del próximo pago.</p>
+  <div class="contact-card"><div class="contact-avatar">AR</div><div class="contact-info"><div class="name">Agustin Raffo</div><div class="role">Jeeves</div><div class="email">agustin.raffo@tryjeeves.com</div><a href="https://wa.me/5491156374880">WhatsApp: +54 9 11 5637-4880</a></div></div>
+  <div class="cta-buttons">
+    <a class="btn-primary" href="https://flows.jeev.es/fb183c49-1421-4aaf-ae0b-c9a09faf59ea" target="_blank" rel="noopener">Abrir la cuenta →</a>
+    <a class="btn-primary btn-wa" href="https://wa.me/5491156374880?text=Hola%20Agustin%2C%20vi%20la%20propuesta%20de%20Jeeves%20para%20Xarxes." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    <a class="btn-primary" style="background:transparent;color:#C9A84C;border:1px solid rgba(201,168,76,.5)" href="mailto:agustin.raffo@tryjeeves.com?subject=Xarxes%20%C3%97%20Jeeves%20%C2%B7%20Propuesta">Responder por mail</a>
+  </div>
+</div></div></section>
+<footer><p><strong>Jeeves</strong> · tryjeeves.com · Propuesta comercial · Xarxes (Tiagora) · Diciembre 2026</p><p style="margin-top:.3rem">Elaborado por Agustin Raffo y Benjamin Giovannini · Jeeves</p></footer>
+<script>
+(function(){
+  function g(i){var v=parseFloat(document.getElementById(i).value);return isNaN(v)||v<0?0:v;}
+  function usd(v){return 'US$ '+Math.round(v).toLocaleString('es-AR');}
+  function set(id,x){document.getElementById(id).textContent=x;}
+  function calc(){
+    var p=g('i-vol')*g('i-pay')/100,q=g('i-vol')*g('i-ppi')/100;
+    set('o-pay',usd(p));set('o-ppi',usd(q));
+    [[1,2700,'primer año'],[2,3600,'desde el segundo año']].forEach(function(y){
+      var d=p+q-y[1];set('l-'+y[0],(d>=0?'Menos comisiones, ':'Costo extra, ')+y[2]);set('o-'+y[0],usd(Math.abs(d)));
+    });
+  }
+  ['i-vol','i-pay','i-ppi'].forEach(function(i){document.getElementById(i).addEventListener('input',calc);});calc();
+})();
+</script>
+</body></html>
